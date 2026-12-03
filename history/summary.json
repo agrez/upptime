@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mail.sheridan.edu.au.ico",
     "slug": "sihe-mail",
     "status": "down",
-    "uptime": "98.04%",
+    "uptime": "98.03%",
     "uptimeDay": "43.09%",
     "uptimeWeek": "24.05%",
-    "uptimeMonth": "53.94%",
-    "uptimeYear": "93.60%",
+    "uptimeMonth": "53.82%",
+    "uptimeYear": "93.59%",
     "time": 1738,
     "timeDay": 1256,
     "timeWeek": 1430,
@@ -97,7 +97,7 @@
       "2026-11-29": 1440,
       "2026-12-02": 911,
       "2026-12-01": 745,
-      "2026-12-03": 730
+      "2026-12-03": 784
     }
   },
   {
@@ -106,11 +106,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.sheridan.edu.au.ico",
     "slug": "sihe-website",
     "status": "down",
-    "uptime": "97.99%",
+    "uptime": "97.98%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "47.45%",
-    "uptimeYear": "93.43%",
+    "uptimeMonth": "47.33%",
+    "uptimeYear": "93.42%",
     "time": 2312,
     "timeDay": 0,
     "timeWeek": 0,
@@ -193,7 +193,7 @@
       "2026-11-21": 1345,
       "2026-11-23": 859,
       "2026-11-22": 1282,
-      "2026-12-03": 1351,
+      "2026-12-03": 1405,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
@@ -211,16 +211,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/canvas.sheridan.edu.au.ico",
     "slug": "sihe-canvas",
     "status": "down",
-    "uptime": "98.16%",
+    "uptime": "98.15%",
     "uptimeDay": "43.42%",
     "uptimeWeek": "24.24%",
-    "uptimeMonth": "54.91%",
-    "uptimeYear": "93.98%",
+    "uptimeMonth": "54.79%",
+    "uptimeYear": "93.97%",
     "time": 3034,
     "timeDay": 2484,
     "timeWeek": 2794,
     "timeMonth": 3324,
-    "timeYear": 3175,
+    "timeYear": 3176,
     "dailyMinutesDown": {
       "2026-05-03": 56,
       "2026-05-04": 96,
@@ -303,7 +303,7 @@
       "2026-11-29": 1440,
       "2026-12-02": 907,
       "2026-12-01": 731,
-      "2026-12-03": 725
+      "2026-12-03": 779
     }
   },
   {
@@ -315,8 +315,8 @@
     "uptime": "98.27%",
     "uptimeDay": "43.76%",
     "uptimeWeek": "24.43%",
-    "uptimeMonth": "55.05%",
-    "uptimeYear": "94.36%",
+    "uptimeMonth": "54.93%",
+    "uptimeYear": "94.35%",
     "time": 1419,
     "timeDay": 1151,
     "timeWeek": 1021,
@@ -407,7 +407,7 @@
       "2026-11-29": 1440,
       "2026-12-02": 902,
       "2026-12-01": 726,
-      "2026-12-03": 721
+      "2026-12-03": 775
     }
   },
   {
@@ -420,12 +420,12 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "16.04%",
+    "uptimeYear": "16.03%",
     "time": 3269,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 3507,
+    "timeYear": 3511,
     "dailyMinutesDown": {
       "2025-12-04": 18,
       "2025-12-07": 18,
@@ -665,7 +665,7 @@
       "2026-08-25": 1440,
       "2026-09-03": 1155,
       "2026-09-02": 1440,
-      "2026-12-03": 1351,
+      "2026-12-03": 1405,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
