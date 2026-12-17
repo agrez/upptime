@@ -8,7 +8,7 @@
     "uptime": "97.81%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "48.11%",
+    "uptimeMonth": "48.26%",
     "uptimeYear": "92.79%",
     "time": 1733,
     "timeDay": 1299,
@@ -113,7 +113,7 @@
     "uptime": "97.72%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "39.40%",
+    "uptimeMonth": "39.56%",
     "uptimeYear": "92.48%",
     "time": 2314,
     "timeDay": 2427,
@@ -220,10 +220,10 @@
     "slug": "sihe-canvas",
     "status": "down",
     "uptime": "97.93%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "99.90%",
+    "uptimeDay": "94.65%",
+    "uptimeWeek": "99.24%",
     "uptimeMonth": "48.27%",
-    "uptimeYear": "93.18%",
+    "uptimeYear": "93.17%",
     "time": 3054,
     "timeDay": 3322,
     "timeWeek": 3432,
@@ -314,7 +314,7 @@
       "2026-12-07": 257,
       "2026-12-06": 1440,
       "2026-12-05": 1170,
-      "2026-12-17": 10
+      "2026-12-17": 77
     }
   },
   {
@@ -323,11 +323,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/student.sheridan.edu.au.ico",
     "slug": "sihe-ums",
     "status": "down",
-    "uptime": "98.05%",
-    "uptimeDay": "99.33%",
-    "uptimeWeek": "99.90%",
+    "uptime": "98.04%",
+    "uptimeDay": "94.66%",
+    "uptimeWeek": "99.24%",
     "uptimeMonth": "48.41%",
-    "uptimeYear": "93.56%",
+    "uptimeYear": "93.55%",
     "time": 1414,
     "timeDay": 1191,
     "timeWeek": 1314,
@@ -422,7 +422,7 @@
       "2026-12-07": 257,
       "2026-12-06": 1440,
       "2026-12-05": 1165,
-      "2026-12-17": 10
+      "2026-12-17": 77
     }
   },
   {
@@ -435,7 +435,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "12.45%",
+    "uptimeYear": "12.44%",
     "time": 3312,
     "timeDay": 0,
     "timeWeek": 0,
@@ -675,7 +675,7 @@
       "2026-08-25": 1440,
       "2026-09-03": 1155,
       "2026-09-02": 1440,
-      "2026-12-17": 198,
+      "2026-12-17": 266,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
